@@ -1,0 +1,29 @@
+.btn-blue {
+  display: inline-block;
+  background-color: #6B72E1;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #5058cc;
+  transform: translateY(-2px);
+}
+
+.btn-dark {
+  display: inline-block;
+  background-color: white;
+  color: #111111;
+  padding: 14px 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.btn-dark:hover {
+  background-color: #eaeaea;
+  transform: translateY(-2px);
+}
